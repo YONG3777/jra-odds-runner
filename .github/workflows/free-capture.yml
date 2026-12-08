@@ -38,7 +38,7 @@ jobs:
       - uses: actions/checkout@v6
         with:
           repository: YONG3777/jra-odds
-          ref: b37cad5ee202395c0d3746c242db1100d6d6887d
+          ref: 5283a5a02d7c01764bfeefc4e19c0e076feafd6a
           token: ${{ secrets.JRA_DATA_TOKEN }}
           persist-credentials: false
       - uses: actions/setup-python@v6
